@@ -70,7 +70,7 @@ Note: The server automatically detects the latest version from GitHub and interc
 ### Шаг 2: Генерация и установка SSL-сертификата
 1. Перейдите в папку в терминале:
    ```bash
-   cd /Users/mac/Desktop/fix
+   cd aktofix
    ```
 2. Запустите генерацию:
    ```bash
