@@ -17,7 +17,7 @@ Browsers require HTTPS for JS assets. We need to create a trusted certificate fo
 
 1. Open Terminal and navigate to the directory:
    ```bash
-   cd /Users/mac/Desktop/fix
+   cd aktofix
    ```
 2. Make the script executable and run it:
    ```bash
